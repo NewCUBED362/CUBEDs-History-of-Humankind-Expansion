@@ -289,8 +289,8 @@
 
 		"tradeRequest": "Our offer reaches you like the first light of dawn. Speak of what you seek and what you bring, and together we shall build a bond as steady as the stones of the earth.",
 
-		"outerColor": [38, 98, 255],
-		"innerColor": [239, 236, 148],
+		"outerColor": [27, 53, 63],
+		"innerColor": [213, 249, 255],
 		"uniqueName": "Ingenuity",
 		"uniques":["Gain [60] [Faith] <upon conquering a city>"],
 		"cities": ["Babylon", "Colonia", "Trier", "Parisius", "Reganesburg", "Mettis", "Mogontia", "Verona", "Soissons",
