@@ -293,7 +293,7 @@
 		"innerColor": [213, 249, 255],
 		"uniqueName": "Ingenuity",
 		"uniques":["Gain [60] [Faith] <upon conquering a city>"],
-		"cities": ["Babylon", "Colonia", "Trier", "Parisius", "Reganesburg", "Mettis", "Mogontia", "Verona", "Soissons",
+		"cities": ["Babylon", "Akkad", "Dur-Kurigalzu", "Nippur", "Borsippa", "Sippar", "Mogontia", "Verona", "Soissons",
 			       "Constantia", "Strasburg", "Basle", "Mediolanum", "Aurelians", "Spira", "Tours"]
 	},
 	//// CITY STATES
