@@ -292,7 +292,7 @@
 		"outerColor": [27, 53, 63],
 		"innerColor": [213, 249, 255],
 		"uniqueName": "Ingenuity",
-		"uniques":["Gain [60] [Faith] <upon conquering a city>"],
+		"uniques":["Free [Great Scientist] appears <upon discovering [Writing] technology>"],
 		"cities": ["Babylon", "Akkad", "Dur-Kurigalzu", "Nippur", "Borsippa", "Sippar", "Opis", "Mari", "Shushan",
 			       "Eshnunna", "Ellasar", "Erech", "Kutha", "Sirpurla", "Neribtum", "Ashur"]
 	},
