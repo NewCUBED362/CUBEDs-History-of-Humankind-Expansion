@@ -292,7 +292,7 @@
 		"outerColor": [27, 53, 63],
 		"innerColor": [213, 249, 255],
 		"uniqueName": "Ingenuity",
-		"uniques":["Free [Great Scientist] appears <upon discovering [Writing] technology>"],
+		"uniques":["Free [Scientist] appears <after discovering [Writing]>"],
 		"cities": ["Babylon", "Akkad", "Dur-Kurigalzu", "Nippur", "Borsippa", "Sippar", "Opis", "Mari", "Shushan",
 			       "Eshnunna", "Ellasar", "Erech", "Kutha", "Sirpurla", "Neribtum", "Ashur"]
 	},
